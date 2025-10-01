@@ -255,4 +255,4 @@ That's it! Now, we just have to restart our app.
 
 Your app now works exactly as before, but with one huge difference: the data is real. Add some todos, mark them as done, then restart the server. Your data is still there.
 
-#### Congratulations! You've built a complete, persistent, real-time web application in pure Python.
+**Congratulations! You've built a complete, persistent, real-time web application in pure Python.**
