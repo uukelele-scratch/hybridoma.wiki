@@ -109,4 +109,6 @@ Open `http://127.0.0.1:5000` in your browser. Click the buttons.
 
 Watch the number change instantly. No page reloads. No custom JS.
 
+Now try open it from another tab. Put them in split screen. Try on another device. Maybe even from another network. Everything updates, in real time.
+
 You just built a reactive web component in pure Python. That's the power of Hybridoma. Now imagine what you can build next.
