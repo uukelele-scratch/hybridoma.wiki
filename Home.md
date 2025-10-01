@@ -4,4 +4,5 @@
 ---
 
 - **[Quick Start Guide](https://github.com/uukelele-scratch/hybridoma/wiki/Quick-Start-Guide)**
-- **[Full, Guided Example](https://github.com/uukelele-scratch/hybridoma/wiki/Guided-Full-Example)**
+- **[Guided Example](https://github.com/uukelele-scratch/hybridoma/wiki/Guided-Full-Example)**
+- **[API Reference](https://github.com/uukelele-scratch/hybridoma/wiki/API-Reference)**
