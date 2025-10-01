@@ -72,7 +72,7 @@ async def index():
     return await app.render("index.html")
 ```
 
-### The `ViewModel` Class
+### `ViewModel` Class
 
 A `ViewModel` is a Python class that acts as the brain for a live component. It holds the component's state and the methods that can be called from the frontend.
 
@@ -136,8 +136,6 @@ class MyComponent(ViewModel):
         ...
 ```
 
----
-
 ### `hy` Template Helpers
 
 Hybridoma injects a helper object named `hy` into all your Jinja2 templates.
@@ -180,8 +178,6 @@ A convenience helper to render an icon from the [Lucide](https://lucide.dev/) ic
 </button>
 ```
 
----
-
 ### `db` Object
 
 Hybridoma provides a pre-configured `db` object for database integration, built on top of `Flask-SQLAlchemy`. It provides a familiar API for Flask developers while ensuring async safety.
@@ -214,8 +210,6 @@ def delete_todo(self, todo_id: int):
         db.session.delete(todo)
     # No db.session.commit() needed!
 ```
-
----
 
 ### Frontend Directives
 
