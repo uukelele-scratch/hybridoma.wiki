@@ -1,4 +1,4 @@
-### Creating a Todo List app.
+## Creating a Todo List app.
 
 In the [Quick Start](https://github.com/uukelele-scratch/hybridoma/wiki/Quick-Start-Guide), you built a simple component. Now, let's build something real: a full-featured, database-backed Todo list application. This walkthrough will introduce you to forms, database integration, and handling lists of data.
 
