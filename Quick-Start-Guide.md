@@ -112,3 +112,5 @@ Watch the number change instantly. No page reloads. No custom JS.
 Now try open it from another tab. Put them in split screen. Try on another device. Maybe even from another network. Everything updates, in real time.
 
 You just built a reactive web component in pure Python. That's the power of Hybridoma. Now imagine what you can build next.
+
+Ready for a real app? Head to the [Full Example](https://github.com/uukelele-scratch/hybridoma/wiki/Guided-Full-Example).
