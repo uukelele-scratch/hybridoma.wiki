@@ -20,13 +20,13 @@ This will go in `app.py`.
 ```python
 # app.py
 
-from hybridoma import App, ViewModel
+from hybridoma import App, ViewModel, view_model
 
 # initialize the app
 app = App(__name__) # just like Flask :)
 
 # create the ViewModel
-@app.view_model(template="counter.html")
+@view_model(template="counter.html")
 class Counter(ViewModel):
     def __init__(self):
         self.count = 0
