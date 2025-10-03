@@ -10,12 +10,13 @@ Let's create the main file: `app.py`.
 ```python
 # app.py
 
-from hybridoma import App, ViewModel, Model
+from hybridoma import App, ViewModel, view_model
+from pydantic import BaseModel
 
 app = App(__name__)
 
 @app.model
-class Todo(Model):
+class Todo(BaseModel):
     id: int
     text: str
     done: bool = False
@@ -25,7 +26,7 @@ todos = [
     Todo(id=2, text="Build a cool app")
 ]
 
-@app.view_model(template="todo_list.html")
+@view_model(template="todo_list.html")
 class TodoList(ViewModel):
     todos: list[Todo] = []
     def __init__(self):
@@ -84,7 +85,7 @@ We need to update our `TodoList` ViewModel. We'll start with an empty list and a
 
 ```python
 
-@app.view_model(template="todo_list.html")
+@view_model(template="todo_list.html")
 class TodoList(ViewModel):
     todos: list[Todo] = []
     def __init__(self):
@@ -125,7 +126,7 @@ Next, we've got to be able to complete and delete our todos.
 We'll need to add two more methods to the TodoList class: `toggle_todo` and `delete_todo`.
 
 ```python
-@app.view_model(template="todo_list.html")
+@view_model(template="todo_list.html")
 class TodoList(ViewModel):
     # ...
 
@@ -187,11 +188,10 @@ Now, we can use an actual database. Additionally, we'll edit our class's methods
 `app.py`
 
 ```python
-from hybridoma import App, ViewModel, Model, db # Import the database.
+from hybridoma import App, ViewModel, view_model, db # Import the database.
 
 app = App(__name__, db_path='sqlite:///todos.db') # Define the database path.
 
-@app.model
 class Todo(db.Model): # The Todo class now inherits from db.Model...
     id = db.Column(db.Integer, primary_key=True) # ...and we update its columns to use Flask-SQLAlchemy syntax.
     text = db.Column(db.String(120), nullable=False)
@@ -204,7 +204,7 @@ async def setup_database(): # Create the database if necessary.
 
 
 # The todo-list now uses asynchronous functions, and connects to the database.
-@app.view_model(template="todo_list.html")
+@view_model(template="todo_list.html")
 class TodoList(ViewModel):
     todos: list[Todo] = []
 
