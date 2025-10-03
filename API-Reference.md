@@ -24,9 +24,11 @@ app = App(__name__)
 
 #### Decorators
 
-##### `@app.view_model(template)`
+##### ~~`@app.view_model(template)`~~ (deprecated)
 
 Registers a class as a ViewModel and links it to a component template.
+
+**Deprecated** - Replaced by `from hybridoma import view_model`
 
 *   `template`: The path to the Jinja2 template file for this component, relative to your `templates` folder.
 
