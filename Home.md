@@ -46,4 +46,4 @@ And using it is even easier! All you need to do is replace your imports:
 + from hybridoma import App, ...
 ```
 
-Ready to build your first app? Head to the [Quick Start Guide](https://github.com/uukelele-scratch/hybridoma/wiki/Quick-Start-Guide)!
+Ready to build your first app? Head to the [Quick Start Guide](https://github.com/uukelele-scratch/hybridoma/wiki/Quick-Start-Guide) to learn how to create a new project, or the [Migration Guide](https://github.com/uukelele-scratch/hybridoma/wiki/Migration-Guide) to migrate an existing Flask or Quart app!
