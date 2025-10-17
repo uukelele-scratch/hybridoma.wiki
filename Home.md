@@ -19,3 +19,31 @@
 - **[Quick Start Guide](https://github.com/uukelele-scratch/hybridoma/wiki/Quick-Start-Guide)**
 - **[Guided Example](https://github.com/uukelele-scratch/hybridoma/wiki/Guided-Full-Example)**
 - **[API Reference](https://github.com/uukelele-scratch/hybridoma/wiki/API-Reference)**
+
+***
+
+Hybridoma is a Python web framework that lets you build modern, reactive user interfaces with zero JavaScript. It's also a drop-in replacement for Flask/Quart apps. Hybridoma prioritizes the developer experience over anything else -- making it great to work with regardless of your skill level.
+
+### Features
+
+* Build reactive UI/UX in pure Python (MMVM structure)
+* Replace your REST API with client-side callable functions
+* Drop-in replacement for Flask and Quart - just change the import!
+* No JavaScript build tools required
+* Designed for maximal efficiency with ASGI
+
+### Getting Started
+
+Installing Hybridoma is as easy as this:
+```
+$ pip install hybridoma
+```
+
+And using it is even easier! All you need to do is replace your imports:
+
+```diff
+- from flask import Flask, ...
++ from hybridoma import App, ...
+```
+
+Ready to build your first app? Head to the [Quick Start Guide](https://github.com/uukelele-scratch/hybridoma/wiki/Quick-Start-Guide)!
